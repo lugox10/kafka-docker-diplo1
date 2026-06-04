@@ -11,7 +11,7 @@ export default defineConfig({
     ['html', { open: 'never', outputFolder: 'playwright-report' }],
   ],
   use: {
-    baseURL: 'http://localhost:3000',
+    baseURL: 'http://localhost:5173',  
     headless: true,
     screenshot: 'only-on-failure',
     trace: 'retain-on-failure',
